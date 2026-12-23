@@ -1,22 +1,22 @@
 ### Hi, I'm Ermyas Misiker
 
-Software engineering student at Addis Ababa University and self-taught programmer (coding since age 15, daily Arch Linux user).  
-I build **Python** backends, **PostgreSQL** systems, offline speech/ML apps, and reverse-engineering tools.
+Self-taught software engineer based in Addis Ababa, Ethiopia (coding since age 15).  
+I build web apps, Python backends, offline speech/ML tools, and standalone desktop/mobile software.
 
 ---
 
-### Selected Projects
+### Projects
 
-- **[Polaris](https://usepolarisai.com)** — Persistent AI mentor & goal-realization platform (`Python`, `FastAPI`, `PostgreSQL 16`, `pgvector`, `TypeScript`, `React`). Builds an evidence-backed user model, syncs planned sessions to Google Calendar, monitors Telegram/RSS/web sources for opportunities, and runs a PostgreSQL job queue (`FOR UPDATE SKIP LOCKED`, `lease_token` fencing, 33 Alembic migrations, RLS, 250+ backend / 180+ frontend tests).
-- **[LISAN](https://github.com/ermizamr/LISAN)** ([Live](https://lisan.ermizamr.tech) · [Telegram Bot](https://t.me/lisanaietbot)) — Offline-first voice-to-voice translation for 4 Horn of Africa languages + English (`Python`, `C++ FFI`, `ONNX Runtime`, `SQLite`, `Flutter`). Runs on-device VITS MMS-TTS + INT8 NLLB-200 at ~114 MB PSS via `mallopt(M_PURGE, 0)`, `<1 ms` SQLite translation memory, live Supabase telemetry, and 373K+ validated pairs.
-- **[Weg](https://weg.ermizamr.tech)** — Bot-free live internal audio subtitles & structured notes for Amharic + English (`Android Kotlin`, `Chrome MV3`, `FastAPI`, `Hohe ASR`, `Gemini Flash`). Features a draggable Android floating subtitle HUD and a FIFO sequential 5s audio chunk queue with Google Meet DOM speaker attribution.
-- **[ProspectPilot](https://github.com/ermizamr/ProspectPilot)** — Bounded Python ReAct research agent for developer-tool prospecting (`Python`, `httpx`, `Pydantic v2`, `GitHub REST API`, `mypy`, `73 pytest tests`, CI) pairing LLM evidence gathering with a deterministic scoring engine.
-- **Ethiopia USB Worm Analysis & Removal Tool** — Reverse-engineered an active Windows USB worm (PE `LegalCopyright` signature, dual-process watchdog, `+16` ASCII `VolumeSerial` kill-switch) and built a zero-dependency native Win32 GUI + CLI removal and 4-layer immunization tool in pure `Go`.
+- **[Polaris](https://usepolarisai.com)** — Persistent AI mentor & goal platform (`Python`, `FastAPI`, `PostgreSQL`, `TypeScript`, `React`). Remembers user goals over time, syncs study plans to Google Calendar, monitors Telegram/RSS/web sources for opportunities, and processes background memory jobs asynchronously in PostgreSQL.
+- **[LISAN](https://github.com/ermizamr/LISAN)** ([Live](https://lisan.ermizamr.tech) · [Telegram Bot](https://t.me/lisanaietbot)) — Offline voice-to-voice translation app for Amharic, Afaan Oromoo, Tigrinya, Somali, and English (`Flutter`, `Dart FFI`, `ONNX Runtime`, `Python`, `SQLite`), built to run under 350 MB RAM on low-cost Android phones.
+- **[Weg](https://weg.ermizamr.tech)** — Bot-free live subtitles and structured notes for Amharic + English (`Android Kotlin`, `Chrome Extension`, `FastAPI`), capturing internal device/tab audio cleanly with a floating Android overlay and Google Meet support.
+- **[ProspectPilot](https://github.com/ermizamr/ProspectPilot)** — Typed Python CLI research agent (`Python`, `GitHub REST API`, `Pydantic`, `pytest`) that collects public GitHub evidence with rate-limit handling and deterministic lead scoring.
+- **Ethiopia USB Worm Cleaner** — Reverse-engineered an active Windows USB worm and built a standalone, zero-dependency Windows GUI/CLI removal and immunization tool in `Go`.
 
 ---
 
-### Core Stack
+### Tools & Languages
 
-`Python` · `PostgreSQL` · `TypeScript` · `Linux (Arch)` · `Git` · `FastAPI` · `SQLAlchemy` · `Go` · `C++ (FFI)` · `Docker`
+`Python` · `TypeScript` · `JavaScript` · `SQL` · `PostgreSQL` · `Go` · `Dart` · `Kotlin` · `FastAPI` · `React` · `Flutter` · `Docker` · `Linux` · `Git`
 
 **Links:** [ermizamr.tech](https://ermizamr.tech) · [LinkedIn](https://linkedin.com/in/ermiyas-misiker) · [ermizamr197@gmail.com](mailto:ermizamr197@gmail.com)
