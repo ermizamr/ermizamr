@@ -11,7 +11,7 @@ I build web apps, Python backends, offline speech/ML tools, and standalone deskt
 - **[LISAN](https://github.com/ermizamr/LISAN)** ([Live](https://lisan.ermizamr.tech) · [Telegram Bot](https://t.me/lisanaietbot)) — Offline voice-to-voice translation app for Amharic, Afaan Oromoo, Tigrinya, Somali, and English (`Flutter`, `Dart FFI`, `ONNX Runtime`, `Python`, `SQLite`), built to run under 350 MB RAM on low-cost Android phones.
 - **[Weg](https://weg.ermizamr.tech)** — Bot-free live subtitles and structured notes for Amharic + English (`Android Kotlin`, `Chrome Extension`, `FastAPI`), capturing internal device/tab audio cleanly with a floating Android overlay and Google Meet support.
 - **[ProspectPilot](https://github.com/ermizamr/ProspectPilot)** — Typed Python CLI research agent (`Python`, `GitHub REST API`, `Pydantic`, `pytest`) that collects public GitHub evidence with rate-limit handling and deterministic lead scoring.
-- **Ethiopia USB Worm Cleaner** — Reverse-engineered an active Windows USB worm and built a standalone, zero-dependency Windows GUI/CLI removal and immunization tool in `Go`.
+- **[Ethiopia USB Worm Cleaner](https://github.com/ermizamr/erradicate-the-virus)** — Reverse-engineered an active Windows USB worm and built a standalone, zero-dependency Windows GUI/CLI removal and immunization tool in `Go`.
 
 ---
 
