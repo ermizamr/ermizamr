@@ -1,64 +1,22 @@
-<!-- "Hero" Header -->
-<div align="center">
-  <img src="https://github.com/BrunnerLivio/brunnerlivio/blob/master/images/welcome.png?raw=true" style="max-width: 100%;" alt="Welcome to my Github Profile" />
-  <br />
-  <br />
-  <img src="images/personal_note.svg" height="50" alt="My Name is ERMI and I like Python" />
-  <br />
-  <br />
-</div>
+### Hi, I'm Ermyas Misiker
 
-<!-- Social -->
-<table width="100%" align="center">
-<tr>
-<td align="center">
-<a href="https://ermiyasmisiker.vercel.app">
-<strong>Visit my personal website </strong>
-<br />
-<br />
-<br />
-<p>
-<img alt="Globe" height="80" src="images/globe.gif">
-</a>
-</p>
-</td>
+Software engineering student at Addis Ababa University and self-taught programmer (coding since age 15, daily Arch Linux user).  
+I build **Python** backends, **PostgreSQL** concurrency/data systems, web/API ingestion pipelines, and low-level reverse-engineering tools.
 
-<td align="center">
-<a href="https://youtu.be/WNZehEJJPAg?si=APtNyxjfS7fpYeII">
-<strong>Listen to cool music</strong>
-<br />
-<br />
-<p>
-<img height="100" alt="Music" src="images/music.gif"> 
-</a>
-</p>
-</td>
-</tr>
-</table>
+---
 
-<div align="center">
-<a href="https://github.com/ermizamr/ermizamr/issues/3#issuecomment-new">
-  <img src="images/guestbook.svg" alt="Guestbook">
-</a> 
-</div>
+### Selected Projects
 
+- **[Polaris](https://usepolarisai.com)** — Personal knowledge & multi-source feed ingestion app (`Python`, `FastAPI`, `PostgreSQL 16`, `pgvector`, `TypeScript`, `React`). Built a PostgreSQL-backed job queue (`FOR UPDATE SKIP LOCKED`, lease tokens, heartbeats), 33 Alembic migrations, RSS/Telegram/web ingestion, and RLS.
+- **[ProspectPilot](https://github.com/ermizamr/ProspectPilot)** — Typed Python CLI crawler & deterministic scoring engine querying the GitHub REST API (`httpx`, Pydantic v2, exponential backoff, strict `mypy`, 73 pytest tests, CI).
+- **[LISAN](https://github.com/ermizamr/LISAN)** ([Live](https://lisan.ermizamr.tech) · [Telegram Bot](https://t.me/lisanaietbot)) — Offline speech-to-speech translation across 4 Ethiopian languages + English under 350MB RAM (`C++ FFI`, `ONNX Runtime`, 8-bit quantized NLLB-200) with 373K+ validated bitext pairs.
+- **Flutter APK Static Analysis & ETL Pipeline** — Disassembled Dart AOT (`libapp.so`) via Blutter and wrote Python ETL & LaTeX normalization scripts extracting 7,187 structured records and 653 image assets.
+- **Ethiopia USB Worm Analysis & Cleaner** — Reverse-engineered an active Windows USB worm (PE signature, dual-process watchdog, `VolumeSerial` kill-switch) and built a zero-dependency cross-compiled `Go` removal & immunization tool.
 
-<!-- Footer -->
+---
 
-<div align="center">
+### Core Stack
 
-<img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
-<br />
-<h6>profile visits count:</h6>
-<div align="center">
+`Python` · `PostgreSQL` · `TypeScript` · `Linux (Arch)` · `Git` · `FastAPI` · `SQLAlchemy` · `Go` · `C++ (FFI)` · `Docker`
 
-![Visitor Count](https://shields.io/endpoint?url=https://hits.dwyl.com/ermizamr/ermizamr.json)
-</div>
-
-<img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/notepad.gif" alt="Site created with Notepad" height="30" />
-<span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
-<img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/ie_logo.gif" alt="Microsoft Internet Explorer" />
-<span>&nbsp;&nbsp;&nbsp;&nbsp;</span>  
-<img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/noframes.gif" alt="No Frames" />
-
-</div>
+**Links:** [ermizamr.tech](https://ermizamr.tech) · [LinkedIn](https://linkedin.com/in/ermiyas-misiker) · [ermizamr197@gmail.com](mailto:ermizamr197@gmail.com)
